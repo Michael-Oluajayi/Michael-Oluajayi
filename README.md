@@ -31,8 +31,8 @@ I build secure cloud environments as code. Every project below is deployed with 
 
 ## 📜 Certifications
 
-- 🔄 CompTIA Security+ (in progress)
-- ⏭️ AWS Certified Solutions Architect - Associate (next)
+- 🔄 CompTIA Security+
+- ⏭️ AWS Certified Solutions Architect - Associate (In Progress)
 
 ---
 
