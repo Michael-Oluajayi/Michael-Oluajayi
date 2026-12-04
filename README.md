@@ -17,7 +17,7 @@ I build secure cloud environments as code. Every project below is deployed with 
 | [**aws-secure-infra**](https://github.com/Michael-Oluajayi/aws-secure-infra) | Hardened AWS environment built from the ground up with zero inbound traffic | VPC isolation, KMS encryption, private subnets |
 | [**aws-soc-dashboard**](https://github.com/Michael-Oluajayi/aws-soc-dashboard) | SOC monitoring that logs every API call and alerts on suspicious activity in near real time | CloudTrail, CloudWatch alarms, SNS alerts |
 | [**aws-zero-trust**](https://github.com/Michael-Oluajayi/aws-zero-trust) | Zero Trust setup where nothing gets access by default | Least privilege IAM, deny by default |
-| [**aws-ir-runbook**](https://github.com/Michael-Oluajayi/aws-ir-runbook) | Incident response runbook for containing a compromised AWS resource | NIST IR lifecycle, isolation and forensics steps |
+| [**aws-ir-runbook**](https://github.com/Michael-Oluajayi/aws-ir-runbook) | Detects unauthorized access, logins without MFA and root account usage, with evidence kept in an encrypted, versioned S3 bucket | CloudWatch alarms, SNS alerts, KMS-encrypted S3 |
 | [**aws-iam-analyzer**](https://github.com/Michael-Oluajayi/aws-iam-analyzer) | Finds risky and overly broad IAM permissions | IAM Access Analyzer, policy review |
 | [**aws-config-compliance**](https://github.com/Michael-Oluajayi/aws-config-compliance) | Continuous compliance checks that flag misconfigurations 24/7 | AWS Config rules, CIS Benchmarks |
 
@@ -46,7 +46,7 @@ I build secure cloud environments as code. Every project below is deployed with 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,bash,powershell" />
+    <img src="https://skillicons.dev/icons?i=py,bash" />
   </a>
 </div>
 
@@ -64,7 +64,7 @@ I build secure cloud environments as code. Every project below is deployed with 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,ansible,ubuntu,kali,prometheus,grafana" />
+    <img src="https://skillicons.dev/icons?i=ubuntu,kali" />
   </a>
 </div>
 
