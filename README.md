@@ -1,50 +1,58 @@
-# Hi, I'm Michael 👋🏾
+# Hi there, I'm Michael 👋🏾
 
-### Cloud Security | AWS | Terraform | DevSecOps 🔐
+### Aspiring Cloud Security Engineer
+---
 
-I build secure cloud environments as code. Every project below is deployed with Terraform, locked down by default and documented so anyone can rebuild it from scratch.
+OVERVIEW
+---
+I'm breaking into cloud security by actually building things, I'm passionate about building and maintaining secure cloud environments. Currently pursing AWS Cloud Practitioner, Azure-900, & CompTia Security+ Certifications
 
-🌐 **Portfolio:** [michael-oluajayi.github.io](https://michael-oluajayi.github.io)
-💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://linkedin.com/in/YOUR-HANDLE)
-📫 **Email:** oluajayimichael25@gmail.com
+Here's what I've been working on:
+* _**Secure Infrastructure**_: I built locked down AWS environments from the ground up. VPC, KMS encryption, zero inbound traffic, all written as code so it's repeatable and version controlled.
+
+* _**Security Monitoring**_: Set up a full SOC monitoring environment where CloudTrail logs every action in my account and I get an email the second something suspicious is detected.
+
+* _**Zero Trust**_: Built out a Zero Trust architecture on AWS where nobody gets access by default. Every role has the minimum permissions it needs and nothing more.
+
+* _**Compliance Automation**_: Deployed automated compliance checks that run 24/7 and flag anything that violates security standards used by government contractors like Booz Allen and Leidos.
 
 ---
 
-## 🛡️ Featured Projects
+<h2>My Tech Stack</h2>
 
-| Project | What it does | Key controls |
-|---|---|---|
-| [**aws-secure-infra**](https://github.com/Michael-Oluajayi/aws-secure-infra) | Hardened AWS environment built from the ground up with zero inbound traffic | VPC isolation, KMS encryption, private subnets |
-| [**aws-soc-dashboard**](https://github.com/Michael-Oluajayi/aws-soc-dashboard) | SOC monitoring that logs every API call and alerts on suspicious activity in near real time | CloudTrail, CloudWatch alarms, SNS alerts |
-| [**aws-zero-trust**](https://github.com/Michael-Oluajayi/aws-zero-trust) | Zero Trust setup where nothing gets access by default | Least privilege IAM, deny by default |
-| [**aws-ir-runbook**](https://github.com/Michael-Oluajayi/aws-ir-runbook) | Incident response runbook for containing a compromised AWS resource | NIST IR lifecycle, isolation and forensics steps |
-| [**aws-iam-analyzer**](https://github.com/Michael-Oluajayi/aws-iam-analyzer) | Finds risky and overly broad IAM permissions | IAM Access Analyzer, policy review |
-| [**aws-config-compliance**](https://github.com/Michael-Oluajayi/aws-config-compliance) | Continuous compliance checks that flag misconfigurations 24/7 | AWS Config rules, CIS Benchmarks |
 
----
 
-## 🧰 Tech Stack
+<h4 align="center">💻  Languages & Scripting</h4>
 
-[![Skills](https://skillicons.dev/icons?i=aws,terraform,linux,bash,git,github,githubactions,docker)](https://skillicons.dev)
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,bash,powershell" />
+  </a>
+</div>
 
-**Security:** IAM · Incident Response · Vulnerability Management · Network Security · Security Hardening · SIEM
-**Frameworks:** NIST 800-53 · CIS Benchmarks · GRC
 
----
+<h4 align="center">⚙️ Developer Tools</h4>
 
-## 🔨 Currently Building
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,azure,terraform,git,github,githubactions,vscode,docker,linux" />
+  </a>
+</div>
 
-- 🏠 **Home lab:** Ubuntu server hardened with CIS Benchmarks, plus Wazuh SIEM detections
-- ⚙️ **DevSecOps pipeline:** Checkov and tfsec scanning every Terraform push in GitHub Actions
-- 🐍 **Python automation:** boto3 scripts that auto-remediate risky AWS configs
 
----
+<h4 align="center">☁️ Libraries & Frameworks</h4>
 
-## 📜 Certifications
-
-- 🔄 CompTIA Security+ (in progress)
-- ⏭️ AWS Certified Solutions Architect - Associate (next)
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kubernetes,ansible,ubuntu,kali,prometheus,grafana" />
+  </a>
+</div>
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Michael-Oluajayi&show_icons=true&theme=github_dark&hide_border=true)
+### GitHub Stats
+![Michael's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Michael-Oluajayi&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=94a3b8&icon_color=378add&count_private=true)
+
+---
+
+![snake](https://raw.githubusercontent.com/Michael-Oluajayi/Michael-Oluajayi/output/github-snake-dark.svg)
