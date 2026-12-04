@@ -1,6 +1,6 @@
 # Hi, I'm Michael 👋🏾
 
-### Cloud Security | AWS | Terraform | DevSecOps 🔐
+### Cloud Security | AWS | Terraform | DevSecOps | Security+
 
 I build secure cloud environments as code. Every project below is deployed with Terraform, locked down by default and documented so anyone can rebuild it from scratch.
 
