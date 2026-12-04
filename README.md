@@ -1,20 +1,39 @@
-# Hi there, I'm Michael 👋🏾
+# Hi, I'm Michael 👋🏾
 
-### Aspiring Cloud Security Engineer
+### Cloud Security | AWS | Terraform | DevSecOps 🔐
+
+I build secure cloud environments as code. Every project below is deployed with Terraform, locked down by default and documented so anyone can rebuild it from scratch.
+
+🌐 **Portfolio:** [michael-oluajayi.github.io](https://michael-oluajayi.github.io)
+📫 **Email:** oluajayimichael25@gmail.com
+
 ---
 
-OVERVIEW
+## 🛡️ Featured Projects
+
+| Project | What it does | Key controls |
+|---|---|---|
+| [**aws-secure-infra**](https://github.com/Michael-Oluajayi/aws-secure-infra) | Hardened AWS environment built from the ground up with zero inbound traffic | VPC isolation, KMS encryption, private subnets |
+| [**aws-soc-dashboard**](https://github.com/Michael-Oluajayi/aws-soc-dashboard) | SOC monitoring that logs every API call and alerts on suspicious activity in near real time | CloudTrail, CloudWatch alarms, SNS alerts |
+| [**aws-zero-trust**](https://github.com/Michael-Oluajayi/aws-zero-trust) | Zero Trust setup where nothing gets access by default | Least privilege IAM, deny by default |
+| [**aws-ir-runbook**](https://github.com/Michael-Oluajayi/aws-ir-runbook) | Incident response runbook for containing a compromised AWS resource | NIST IR lifecycle, isolation and forensics steps |
+| [**aws-iam-analyzer**](https://github.com/Michael-Oluajayi/aws-iam-analyzer) | Finds risky and overly broad IAM permissions | IAM Access Analyzer, policy review |
+| [**aws-config-compliance**](https://github.com/Michael-Oluajayi/aws-config-compliance) | Continuous compliance checks that flag misconfigurations 24/7 | AWS Config rules, CIS Benchmarks |
+
 ---
-I'm breaking into cloud security by actually building things, I'm passionate about building and maintaining secure cloud environments. Currently pursing AWS Cloud Practitioner, Azure-900, & CompTia Security+ Certifications
 
-Here's what I've been working on:
-* _**Secure Infrastructure**_: I built locked down AWS environments from the ground up. VPC, KMS encryption, zero inbound traffic, all written as code so it's repeatable and version controlled.
+## 🔨 Currently Building
 
-* _**Security Monitoring**_: Set up a full SOC monitoring environment where CloudTrail logs every action in my account and I get an email the second something suspicious is detected.
+- 🏠 **Home lab:** Ubuntu server hardened with CIS Benchmarks, plus Wazuh SIEM detections
+- ⚙️ **DevSecOps pipeline:** Checkov and tfsec scanning every Terraform push in GitHub Actions
+- 🐍 **Python automation:** boto3 scripts that auto-remediate risky AWS configs
 
-* _**Zero Trust**_: Built out a Zero Trust architecture on AWS where nobody gets access by default. Every role has the minimum permissions it needs and nothing more.
+---
 
-* _**Compliance Automation**_: Deployed automated compliance checks that run 24/7 and flag anything that violates security standards used by government contractors like Booz Allen and Leidos.
+## 📜 Certifications
+
+- 🔄 CompTIA Security+ (in progress)
+- ⏭️ AWS Certified Solutions Architect - Associate (next)
 
 ---
 
