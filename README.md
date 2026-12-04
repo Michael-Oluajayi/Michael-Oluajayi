@@ -5,8 +5,6 @@
 I build secure cloud environments as code. Every project below is deployed with Terraform, locked down by default and documented so anyone can rebuild it from scratch.
 
 🌐 **Portfolio:** [michael-oluajayi.github.io](https://michael-oluajayi.github.io)<br>
-💼 **LinkedIn:** [linkedin.com/in/michael-oluajayi](https://www.linkedin.com/in/michael-oluajayi/)<br>
-📫 **Email:** oluajayimichael25@gmail.com
 
 ---
 
