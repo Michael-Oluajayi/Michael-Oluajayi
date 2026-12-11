@@ -69,7 +69,6 @@ I build secure cloud environments as code. Every project below is deployed with 
 ---
 
 ### GitHub Stats
-![Michael's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Michael-Oluajayi&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=94a3b8&icon_color=378add&count_private=true)
 
 ---
 
